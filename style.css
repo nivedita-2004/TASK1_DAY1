@@ -1,9 +1,9 @@
-/* General Styles */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
 }
 
 body {
@@ -12,7 +12,7 @@ body {
     line-height: 1.6;
 }
 
-/* Navbar */
+
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -43,11 +43,9 @@ body {
     transition: color 0.3s;
 }
 
-.nav-links a:hover {
-    color: #ff6b6b;
-}
 
-/* Hero Section */
+
+
 .hero {
     height: 60vh;
     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
@@ -68,7 +66,7 @@ body {
 
 .btn {
     display: inline-block;
-    background: #ff6b6b;
+    background: blueviolet;
     color: white;
     padding: 0.8rem 2rem;
     text-decoration: none;
@@ -81,7 +79,7 @@ body {
     background: #ee5253;
 }
 
-/* Pet Gallery */
+
 .pet-gallery {
     padding: 4rem 5%;
     text-align: center;
@@ -98,7 +96,7 @@ body {
     gap: 2rem;
 }
 
-/* Pet Cards */
+
 .card {
     background: white;
     padding: 1.5rem;
@@ -127,7 +125,7 @@ body {
     margin-top: 1rem;
 }
 
-/* Footer */
+
 footer {
     text-align: center;
     padding: 2rem;
